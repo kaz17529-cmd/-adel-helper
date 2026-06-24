@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="WADA eラーニングシステム「ADEL」のクイズ問題と回答を英語・日本語で素早く検索できる高機能ヘルパーツール。">
+    <title>ADEL回答くん - ADEL Quiz Helper & Solver</title>
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&family=Noto+Sans+JP:wght@300;400;500;700&display=swap" rel="stylesheet">
+    
+    <!-- Local Stylesheet -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="glass-bg"></div>
+    <div class="glow-effect blob-1"></div>
+    <div class="glow-effect blob-2"></div>
+    
+    <div class="app-container">
+        <!-- Sidebar / Brand Header -->
+        <header class="app-header">
+            <div class="logo-area">
+                <div class="logo-icon">
+                    <svg viewBox="0 0 24 24" width="28" height="28" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+                        <path d="M12 22c5.523 0 10-4.477 10-10S17.523 2 12 2 2 6.477 2 12s4.477 10 10 10z"/>
+                        <path d="m9 12 2 2 4-4"/>
+                    </svg>
+                </div>
+                <div class="logo-text">
+                    <h1>ADEL回答くん</h1>
+                    <span class="version-badge">v1.0</span>
+                </div>
+            </div>
+            <p class="description">WADA (世界アンチ・ドーピング機構) ADEL eラーニングクイズの検索・解答アシスタント。英語の原文クイズを日本語・英語で即座に検索できます。</p>
+            
+            <div class="stats-panel">
+                <div class="stat-card">
+                    <span class="stat-value" id="total-questions">25</span>
+                    <span class="stat-label">収録問題数</span>
+                </div>
+                <div class="stat-card">
+                    <span class="stat-value" id="results-count">25</span>
+                    <span class="stat-label">ヒット数</span>
+                </div>
+            </div>
+            
+            <div class="quick-tips">
+                <h3>使い方 &amp; ヒント</h3>
+                <ul>
+                    <li><span class="tip-icon">💡</span>キーワードを入れると英語と日本語両方から同時検索されます。</li>
+                    <li><span class="tip-icon">🔎</span>「Trimetoquinol」や「居場所」など部分一致に対応。</li>
+                    <li><span class="tip-icon">🛡️</span>アンチ・ドーピング無過失責任の基本を学びながら活用してください。</li>
+                </ul>
+            </div>
+            
+            <footer class="app-footer">
+                <p>&copy; 2026 ADEL回答くん. For Educational Use Only.</p>
+            </footer>
+        </header>
+        
+        <!-- Main Content Area -->
+        <main class="main-content">
+            <!-- Search & Controls Section -->
+            <section class="controls-section">
+                <div class="search-bar-container">
+                    <div class="search-icon">
+                        <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2.5">
+                            <circle cx="11" cy="11" r="8"/>
+                            <line x1="21" y1="21" x2="16.65" y2="16.65"/>
+                        </svg>
+                    </div>
+                    <input type="text" id="search-input" placeholder="問題文、キーワード、またはファイル名を入力..." autocomplete="off">
+                    <button id="clear-search" class="clear-btn" aria-label="検索をクリア">
+                        <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.5">
+                            <line x1="18" y1="6" x2="6" y2="18"/>
+                            <line x1="6" y1="6" x2="18" y2="18"/>
+                        </svg>
+                    </button>
+                </div>
+                
+                <div class="filter-controls">
+                    <!-- Category Tabs -->
+                    <div class="filter-tabs">
+                        <button id="filter-all" class="tab-btn active" data-filter="all">すべて</button>
+                        <button id="filter-single" class="tab-btn" data-filter="single">単一選択</button>
+                        <button id="filter-multiple" class="tab-btn" data-filter="multiple">複数選択</button>
+                        <button id="filter-order" class="tab-btn" data-filter="order">順序整列</button>
+                    </div>
+                    
+                    <!-- Language Toggles -->
+                    <div class="lang-toggles">
+                        <span class="toggle-label">検索対象:</span>
+                        <div class="toggle-group">
+                            <button id="search-both" class="toggle-btn active" data-lang="both">両方</button>
+                            <button id="search-en" class="toggle-btn" data-lang="en">英語のみ</button>
+                            <button id="search-jp" class="toggle-btn" data-lang="jp">日本語のみ</button>
+                        </div>
+                    </div>
+                </div>
+            </section>
+            
+            <!-- Cards Grid Section -->
+            <section class="results-section">
+                <div id="cards-grid" class="cards-grid">
+                    <!-- Rendered Dynamically via JS -->
+                </div>
+                
+                <!-- Empty State -->
+                <div id="empty-state" class="empty-state hidden">
+                    <div class="empty-icon">
+                        <svg viewBox="0 0 24 24" width="64" height="64" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                            <circle cx="12" cy="12" r="10"/>
+                            <line x1="8" y1="12" x2="16" y2="12"/>
+                        </svg>
+                    </div>
+                    <h2>一致する問題が見つかりません</h2>
+                    <p>スペルを確認するか、別のキーワード（例: 「TUE」「テスト」「medication」等）で試してください。</p>
+                </div>
+            </section>
+        </main>
+    </div>
+    
+    <!-- Local Javascript -->
+    <script src="app.js"></script>
+</body>
+</html>

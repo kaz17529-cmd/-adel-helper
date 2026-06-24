@@ -1,0 +1,965 @@
+[
+  {
+    "id": 1,
+    "filename": "スクリーンショット 2026-06-24 090133.png",
+    "question_en": "Athlete A is a tennis player participating in the next Olympic Games. He would like to find out more about the anti-doping rules for the Games. Which organization website should he check?",
+    "question_jp": "アスリートAは、次のオリンピックに出場するテニス選手です。彼は大会のアンチ・ドーピング規則について詳しく知りたいと考えています。どの組織のウェブサイトを確認すべきでしょうか？",
+    "type": "single",
+    "options": [
+      {
+        "id": "A",
+        "text_en": "The International Olympic Committee (IOC)",
+        "text_jp": "国際オリンピック委員会 (IOC)",
+        "is_correct": true
+      },
+      {
+        "id": "B",
+        "text_en": "The National Olympic Committee (NOC)",
+        "text_jp": "国内オリンピック委員会 (NOC)",
+        "is_correct": false
+      },
+      {
+        "id": "C",
+        "text_en": "The International Tennis Federation",
+        "text_jp": "国際テニス連盟 (ITF)",
+        "is_correct": false
+      },
+      {
+        "id": "D",
+        "text_en": "The World Anti-Doping Agency (WADA)",
+        "text_jp": "世界アンチ・ドーピング機構 (WADA)",
+        "is_correct": false
+      }
+    ]
+  },
+  {
+    "id": 2,
+    "filename": "スクリーンショット 2026-06-24 090233.png",
+    "question_en": "If an international-level athlete wants to appeal an anti-doping rule violation or Therapeutic Use Exemption (TUE) decision at the highest level, which organization should they go to?",
+    "question_jp": "国際レベルのアスリートが、アンチ・ドーピング規則違反または治療使用特例（TUE）の決定に対して最高レベルで不服申し立てを行いたい場合、どの組織に行くべきでしょうか？",
+    "type": "single",
+    "options": [
+      {
+        "id": "A",
+        "text_en": "The International Olympic Committee (IOC)",
+        "text_jp": "国際オリンピック委員会 (IOC)",
+        "is_correct": false
+      },
+      {
+        "id": "B",
+        "text_en": "The World Anti-Doping Agency (WADA)",
+        "text_jp": "世界アンチ・ドーピング機構 (WADA)",
+        "is_correct": false
+      },
+      {
+        "id": "C",
+        "text_en": "The International Testing Agency (ITA)",
+        "text_jp": "国際検査機関 (ITA)",
+        "is_correct": false
+      },
+      {
+        "id": "D",
+        "text_en": "The Court of Arbitration for Sport (CAS)",
+        "text_jp": "スポーツ仲裁裁判所 (CAS)",
+        "is_correct": true
+      }
+    ]
+  },
+  {
+    "id": 3,
+    "filename": "スクリーンショット 2026-06-24 090251.png",
+    "question_en": "The in-competition period starts when?",
+    "question_jp": "競技会（イン・コンペティション）期間はいつから始まりますか？",
+    "type": "single",
+    "options": [
+      {
+        "id": "A",
+        "text_en": "48 hours before the competition",
+        "text_jp": "競技会の48時間前",
+        "is_correct": false
+      },
+      {
+        "id": "B",
+        "text_en": "At 11:59PM the day before the competition",
+        "text_jp": "競技会の前日の午後11時59分",
+        "is_correct": true
+      },
+      {
+        "id": "C",
+        "text_en": "24-hours before the competition starts",
+        "text_jp": "競技会開始の24時間前",
+        "is_correct": false
+      },
+      {
+        "id": "D",
+        "text_en": "3 days before the competition",
+        "text_jp": "競技会の3日前",
+        "is_correct": false
+      }
+    ]
+  },
+  {
+    "id": 4,
+    "filename": "スクリーンショット 2026-06-24 090316.png",
+    "question_en": "There is an asthma medication that can be bought over the counter in some countries and is used to treat colds too. It contains the following ingredients: Chlorpheniramine 3.00 mg, Trimetoquinol 2.00 mg, Guaifenesin 75.00 mg, Dextromethorphan 15.00 mg. Is this medication safe to use?",
+    "question_jp": "一部の国で市販薬として購入でき、風邪の治療にも使用される喘息治療薬があります。これには以下の成分が含まれています：クロルフェニラミン 3.00 mg、トリメトキノール 2.00 mg、グアイフェネシン 75.00 mg、デキストロメトルファン 15.00 mg。この薬は安全に使用できますか？",
+    "type": "single",
+    "options": [
+      {
+        "id": "A",
+        "text_en": "Yes",
+        "text_jp": "はい（安全である）",
+        "is_correct": false
+      },
+      {
+        "id": "B",
+        "text_en": "No",
+        "text_jp": "いいえ（安全ではない）",
+        "is_correct": true
+      }
+    ]
+  },
+  {
+    "id": 5,
+    "filename": "スクリーンショット 2026-06-24 090334.png",
+    "question_en": "Which of the asthma medication's ingredients are banned? Select all that apply.",
+    "question_jp": "その喘息治療薬の成分のうち、禁止されているものはどれですか？当てはまるものをすべて選択してください。",
+    "type": "multiple",
+    "options": [
+      {
+        "id": "A",
+        "text_en": "Trimetoquinol 2.00 mg",
+        "text_jp": "トリメトキノール 2.00 mg (禁止成分)",
+        "is_correct": true
+      },
+      {
+        "id": "B",
+        "text_en": "Guaifenesin 75.00 mg",
+        "text_jp": "グアイフェネシン 75.00 mg",
+        "is_correct": false
+      },
+      {
+        "id": "C",
+        "text_en": "Chlorpheniramine 3.00 mg",
+        "text_jp": "クロルフェニラミン 3.00 mg",
+        "is_correct": false
+      },
+      {
+        "id": "D",
+        "text_en": "Dextromethorphan 15.00 mg",
+        "text_jp": "デキストロメトルファン 15.00 mg",
+        "is_correct": false
+      }
+    ]
+  },
+  {
+    "id": 6,
+    "filename": "スクリーンショット 2026-06-24 090345.png",
+    "question_en": "When is the substance (Trimetoquinol 2.00 mg) banned?",
+    "question_jp": "その物質（トリメトキノール 2.00 mg）はいつ禁止されますか？",
+    "type": "single",
+    "options": [
+      {
+        "id": "A",
+        "text_en": "At all times",
+        "text_jp": "常に（競技会内外を問わず常に禁止）",
+        "is_correct": true
+      },
+      {
+        "id": "B",
+        "text_en": "It's ok up to a certain dose",
+        "text_jp": "特定の用量までは許可される",
+        "is_correct": false
+      },
+      {
+        "id": "C",
+        "text_en": "In-competition only",
+        "text_jp": "競技会内のみ禁止",
+        "is_correct": false
+      },
+      {
+        "id": "D",
+        "text_en": "As a threshold substance",
+        "text_jp": "閾値物質として判定",
+        "is_correct": false
+      }
+    ]
+  },
+  {
+    "id": 7,
+    "filename": "スクリーンショット 2026-06-24 090404.png",
+    "question_en": "What steps should an athlete take if they need to apply for a Therapeutic Use Exemption (TUE)? Place the steps in the correct order.",
+    "question_jp": "アスリートが治療使用特例（TUE）を申請する必要がある場合、どのような手順を踏むべきでしょうか？正しい順序に並べ替えてください。",
+    "type": "order",
+    "options": [
+      {
+        "id": "1",
+        "text_en": "Step 1: Obtain a diagnosis from a medical professional",
+        "text_jp": "ステップ 1: 医療専門家から診断を受ける",
+        "is_correct": true
+      },
+      {
+        "id": "2",
+        "text_en": "Step 2: Obtain a TUE form from the relevant ADO",
+        "text_jp": "ステップ 2: 関連するアンチ・ドーピング機関（ADO）からTUE申請書を入手する",
+        "is_correct": true
+      },
+      {
+        "id": "3",
+        "text_en": "Step 3: Have a physician complete the TUE form",
+        "text_jp": "ステップ 3: 医師にTUE申請書を記入してもらう",
+        "is_correct": true
+      },
+      {
+        "id": "4",
+        "text_en": "Step 4: Submit the form back to the ADO as soon as possible",
+        "text_jp": "ステップ 4: できるだけ早く申請書をADOに提出する",
+        "is_correct": true
+      }
+    ]
+  },
+  {
+    "id": 8,
+    "filename": "スクリーンショット 2026-06-24 090419.png",
+    "question_en": "If an athlete is granted a Therapeutic Use Exemption (TUE) what should they remember to do? Select all that apply.",
+    "question_jp": "アスリートが治療使用特例（TUE）を認められた場合、何を忘れないようにすべきでしょうか？当てはまるものをすべて選択してください。",
+    "type": "multiple",
+    "options": [
+      {
+        "id": "A",
+        "text_en": "Carry a copy of the TUE certificate with them.",
+        "text_jp": "TUE証明書のコピーを常に携帯する。",
+        "is_correct": true
+      },
+      {
+        "id": "B",
+        "text_en": "Check the expiration date of the TUE and apply for a new one if needed.",
+        "text_jp": "TUEの有効期限を確認し、必要に応じて新しいものを申請する。",
+        "is_correct": true
+      },
+      {
+        "id": "C",
+        "text_en": "Mail a copy of the TUE certificate to WADA.",
+        "text_jp": "TUE証明書のコピーをWADAに郵送する。",
+        "is_correct": false
+      }
+    ]
+  },
+  {
+    "id": 9,
+    "filename": "スクリーンショット 2026-06-24 090435.png",
+    "question_en": "An athlete is participating in a Major Games and a couple of days before his competition he's prescribed a medication that contains a banned substance. He doesn't have a valid Therapeutic Use Exemption (TUE) so he prepares a new application. Who should he submit his application to?",
+    "question_jp": "アスリートが主要大会（Major Games）に参加しており、競技の数日前に禁止物質を含む薬を処方されました。彼は有効な治療使用特例（TUE）を持っていないため、新規申請書を作成します。彼は申請書を誰に提出すべきでしょうか？",
+    "type": "single",
+    "options": [
+      {
+        "id": "A",
+        "text_en": "His National Anti-Doping Organization (NADO)",
+        "text_jp": "国内アンチ・ドーピング機関 (NADO)",
+        "is_correct": false
+      },
+      {
+        "id": "B",
+        "text_en": "His International Federation (IF)",
+        "text_jp": "国際競技連盟 (IF)",
+        "is_correct": false
+      },
+      {
+        "id": "C",
+        "text_en": "The Major Event Organization (MEO)",
+        "text_jp": "主要大会組織委員会 (MEO) (大会期間中はMEOがTUE権限を持ちます)",
+        "is_correct": true
+      },
+      {
+        "id": "D",
+        "text_en": "His National Olympic Committee (NOC)",
+        "text_jp": "国内オリンピック委員会 (NOC)",
+        "is_correct": false
+      }
+    ]
+  },
+  {
+    "id": 10,
+    "filename": "スクリーンショット 2026-06-24 103257.png",
+    "question_en": "Which of the following must Registered Testing Pool (RTP) athletes include in their Whereabouts information? Select all that apply.",
+    "question_jp": "登録検査対象者リスト（RTP）に含まれるアスリートは、自身の居場所（Whereabouts）情報に以下の中のどれを含める必要がありますか？当てはまるものをすべて選択してください。",
+    "type": "multiple",
+    "options": [
+      {
+        "id": "A",
+        "text_en": "A 60-minute time slot where they will be available for testing",
+        "text_jp": "検査を受けることができる毎日60分間の時間枠",
+        "is_correct": true
+      },
+      {
+        "id": "B",
+        "text_en": "The address of an emergency contact",
+        "text_jp": "緊急連絡先の住所",
+        "is_correct": false
+      },
+      {
+        "id": "C",
+        "text_en": "Details of any competitions they are attending",
+        "text_jp": "出場するすべての競技会の詳細",
+        "is_correct": true
+      },
+      {
+        "id": "D",
+        "text_en": "Their home address where they can receive mail",
+        "text_jp": "郵便物を受け取ることができる自宅住所",
+        "is_correct": true
+      },
+      {
+        "id": "E",
+        "text_en": "Their coach's contact details",
+        "text_jp": "コーチの連絡先詳細",
+        "is_correct": false
+      },
+      {
+        "id": "F",
+        "text_en": "Their phone number",
+        "text_jp": "自身の電話番号",
+        "is_correct": true
+      },
+      {
+        "id": "G",
+        "text_en": "The name and contact details for their National Olympic Committee (NOC)",
+        "text_jp": "国内オリンピック委員会（NOC）の名前と連絡先詳細",
+        "is_correct": false
+      },
+      {
+        "id": "H",
+        "text_en": "Details of their regular activities such as work or school",
+        "text_jp": "仕事や学校などの定期的な活動の詳細",
+        "is_correct": true
+      }
+    ]
+  },
+  {
+    "id": 11,
+    "filename": "スクリーンショット 2026-06-24 090517.png",
+    "question_en": "Athlete C has been included in her NADO's RTP. She is also a university student living in the university dorms. She's using ADAMS/Athlete Central to complete her Whereabouts information for the first quarter of the year. She's filling out the information about her regular activities... Is this sufficient information? (Category: Regular Activities, Address: National University, 845 Sherbrooke Street West, Date: 13 January 2021, Start: 9am, End: 11am, Recurrence: Every Monday)",
+    "question_jp": "アスリートCは国内アンチ・ドーピング機関（NADO）の登録検査対象者リスト（RTP）に含まれています。彼女は大学の寮に住む大学生でもあります。彼女はADAMSやAthlete Centralを使用して、年の第1四半期の居場所（Whereabouts）情報を記入しています。彼女は定期的な活動について以下の情報を記入しました。この情報は十分でしょうか？\n・カテゴリ: 定期的な活動\n・場所: 国立大学 (845 Sherbrooke Street West)\n・日付: 2021年1月13日, 午前9時〜午前11時\n・繰り返し: 毎週月曜日",
+    "type": "single",
+    "options": [
+      {
+        "id": "A",
+        "text_en": "Sufficient",
+        "text_jp": "十分である",
+        "is_correct": false
+      },
+      {
+        "id": "B",
+        "text_en": "Not sufficient",
+        "text_jp": "不十分である (毎週月曜日の2時間だけの登録では、その他の曜日や時間帯の情報が全く足りていません)",
+        "is_correct": true
+      }
+    ]
+  },
+  {
+    "id": 12,
+    "filename": "スクリーンショット 2026-06-24 090537.png",
+    "question_en": "What are the possible consequences of taking prohibited substances? Select all that apply.",
+    "question_jp": "禁止物質を摂取した場合、どのような結果を招く可能性がありますか？当てはまるものをすべて選択してください。",
+    "type": "multiple",
+    "options": [
+      {
+        "id": "A",
+        "text_en": "Giving medals back",
+        "text_jp": "メダルの剥奪・返還",
+        "is_correct": true
+      },
+      {
+        "id": "B",
+        "text_en": "Isolation from peers and sport",
+        "text_jp": "仲間やスポーツ界からの孤立",
+        "is_correct": true
+      },
+      {
+        "id": "C",
+        "text_en": "Adverse health effects",
+        "text_jp": "健康への深刻な悪影響",
+        "is_correct": true
+      },
+      {
+        "id": "D",
+        "text_en": "Loss of sport funding",
+        "text_jp": "資金援助やスポンサー契約の喪失",
+        "is_correct": true
+      },
+      {
+        "id": "E",
+        "text_en": "A sanction that is made public",
+        "text_jp": "公表される制裁処分（社会的信用の失墜）",
+        "is_correct": true
+      },
+      {
+        "id": "F",
+        "text_en": "Financial penalties",
+        "text_jp": "金銭的ペナルティ（罰金）",
+        "is_correct": true
+      }
+    ]
+  },
+  {
+    "id": 13,
+    "filename": "スクリーンショット 2026-06-24 103420.png",
+    "question_en": "Which of the following could be a vulnerable period in an athlete's career? Select all that apply.",
+    "question_jp": "アスリートのキャリアの中で、禁止物質の誘惑に負けやすくなる（脆弱な）時期はどれですか？当てはまるものをすべて選択してください。",
+    "type": "multiple",
+    "options": [
+      {
+        "id": "A",
+        "text_en": "Having one final competition left to qualify for a major event, such as the Olympic Games or World Championships",
+        "text_jp": "オリンピックや世界選手権などの主要大会の出場権を獲得するための最後の1つの大会を控えているとき",
+        "is_correct": true
+      },
+      {
+        "id": "B",
+        "text_en": "After receiving a big sponsorship deal that is dependent on competition results and performances",
+        "text_jp": "競技結果やパフォーマンスに依存する高額なスポンサー契約を獲得した直後",
+        "is_correct": true
+      },
+      {
+        "id": "C",
+        "text_en": "When close to, or reaching retirement from sport",
+        "text_jp": "現役引退が近づいている、または引退に達したとき",
+        "is_correct": true
+      },
+      {
+        "id": "D",
+        "text_en": "Before a press conference",
+        "text_jp": "プレス発表（記者会見）の前",
+        "is_correct": false
+      },
+      {
+        "id": "E",
+        "text_en": "When injured",
+        "text_jp": "怪我をしているとき（焦りから禁止薬物に頼るリスクが高まります）",
+        "is_correct": true
+      },
+      {
+        "id": "F",
+        "text_en": "Moving away from family and friends to a national training center for the first time",
+        "text_jp": "初めて家族や友人と離れてナショナルトレーニングセンターに移籍するとき（精神的孤独やプレッシャーによる）",
+        "is_correct": true
+      }
+    ]
+  },
+  {
+    "id": 14,
+    "filename": "スクリーンショット 2026-06-24 090618.png",
+    "question_en": "One evening, while home, during the out-of-competition period, an athlete received a ring at her door. It was a Doping Control Officer (DCO). The DCO requested that the athlete provide a urine sample. But, it was long past the 60-minute time slot she had provided in her Whereabouts information and she was no longer at her training facility. The athlete did not provide the sample and asked the DCO to leave. What is the consequence?",
+    "question_jp": "ある日の夕方、競技会外期間中に自宅にいたアスリートの家のチャイムが鳴りました。それはドーピング検査官（DCO）でした。DCOはアスリートに尿サンプルの提供を求めました。しかし、それは彼女が居場所情報に登録していた60分間の時間枠を大幅に過ぎており、彼女は練習施設にもいませんでした。アスリートはサンプルを提供せず、DCOに立ち去るよう求めました。どうなるでしょうか？",
+    "type": "single",
+    "options": [
+      {
+        "id": "A",
+        "text_en": "The athlete is not at fault as the DCO came outside the 60-minute time slot and should not receive an ADRV.",
+        "text_jp": "DCOが指定の60分枠外に来たためアスリートに落ち度はなく、規則違反（ADRV）にはならない。",
+        "is_correct": false
+      },
+      {
+        "id": "B",
+        "text_en": "The athlete has committed a Whereabouts failure and should receive a 1-2 year period of ineligibility.",
+        "text_jp": "アスリートは居場所情報の義務を怠ったため、1〜2年間の資格停止処分を受けるべきである。",
+        "is_correct": false
+      },
+      {
+        "id": "C",
+        "text_en": "The athlete has committed an Anti-Doping Rule Violation (ADRV) for Evasion/Refusal and should receive a 2-4 year period of ineligibility.",
+        "text_jp": "アスリートは回避・拒否によるアンチ・ドーピング規則違反（ADRV）を犯したため、2〜4年間の資格停止処分を受けるべきである。(検査自体は指定時間外でも要求があれば受けなければなりません)",
+        "is_correct": true
+      }
+    ]
+  },
+  {
+    "id": 15,
+    "filename": "スクリーンショット 2026-06-24 102445.png",
+    "question_en": "After inputting his Whereabouts information, Athlete D quickly put it out of his mind so he could go back to focusing on his training. But the very next day his training facility was flooded by a burst pipe. Major renovations were needed and Athlete D needed to relocate to another fitness center. With the chaos of relocation, Athlete D felt relieved that his coach reminded him about his Whereabouts and offered to update it for him. A few weeks later, Athlete D was contacted by his Anti-Doping Organization (ADO) to inform him that he had missed a test. He was confused. Hadn't his coach updated his Whereabouts? Was this his fault or his coach's?",
+    "question_jp": "居場所情報を提出した後、アスリートDは練習に集中するため、そのことをすぐに頭から消し去りました。しかしその翌日、彼の練習施設が配管の破裂により浸水してしまいました。大規模な改修が必要になり、アスリートDは別のフィットネスセンターに移転しなければなりませんでした。移転の混乱の中、コーチが居場所情報について思い出させ、代わりに更新することを申し出てくれたため、アスリートDは安堵しました。数週間後、アスリートDはアンチ・ドーピング機関（ADO）から、検査を受け損ねた（検査未受検）という連絡を受けました。彼は混乱しました。「コーチが居場所情報を更新してくれたのではなかったのか？」 これは彼とコーチのどちらの責任でしょうか？",
+    "type": "single",
+    "options": [
+      {
+        "id": "A",
+        "text_en": "This was an accident so there are no consequences for either the coach or the athlete.",
+        "text_jp": "これは事故（不可抗力）であるため、コーチにもアスリートにも不利益な結果は生じない。",
+        "is_correct": false
+      },
+      {
+        "id": "B",
+        "text_en": "Both the athlete and the coach are at fault and both could receive an ADRV if this happens 2 more times in a 12-month period.",
+        "text_jp": "アスリートとコーチの両方に過失があり、12ヶ月の間にあと2回これが起きると、両方が規則違反（ADRV）を受ける可能性がある。",
+        "is_correct": false
+      },
+      {
+        "id": "C",
+        "text_en": "The athlete is responsible for his own Whereabouts. Even if the coach promised to update the information it is the athlete's responsibility to ensure that it is correct and only he can receive an ADRV for a Whereabouts failure.",
+        "text_jp": "アスリートは自己の居場所情報に対して全責任を負います。たとえコーチが情報の更新を約束したとしても、それが正しいか確認するのはアスリートの責任であり、居場所情報の義務を怠ったことによる規則違反（ADRV）を受けるのはアスリートのみです。",
+        "is_correct": true
+      },
+      {
+        "id": "D",
+        "text_en": "The coach should have updated the Whereabouts information. If this happens 2 more times in a 12-month period the coach should receive an Anti-Doping Rule Violation (ADRV).",
+        "text_jp": "コーチが居場所情報を更新すべきでした。12ヶ月の間にあと2回これが起きると、コーチがアンチ・ドーピング規則違反（ADRV）を受けるべきである。",
+        "is_correct": false
+      }
+    ]
+  },
+  {
+    "id": 16,
+    "filename": "スクリーンショット 2026-06-24 090804.png",
+    "question_en": "Which of the following statements about testing are true? Select all that apply.",
+    "question_jp": "検査について、以下の説明のうち正しいものはどれですか？当てはまるものをすべて選択してください。",
+    "type": "multiple",
+    "options": [
+      {
+        "id": "A",
+        "text_en": "Any athlete under the jurisdiction of an Anti-Doping Organization (ADO) and subject to their anti-doping rules can be tested, even when they aren't in their home country.",
+        "text_jp": "アンチ・ドーピング機関（ADO）の管轄下にありアンチ・ドーピング規則に従うアスリートは、自国にいない場合でも検査を受ける可能性がある。",
+        "is_correct": true
+      },
+      {
+        "id": "B",
+        "text_en": "Coaches and other Athlete Support Personnel (ASP) can be tested",
+        "text_jp": "コーチやその他のアスリートサポートパーソネル（ASP）も検査（サンプル採取）を受けることができる。(サポートスタッフは検査対象外)",
+        "is_correct": false
+      },
+      {
+        "id": "C",
+        "text_en": "Testing can involve a urine sample, a blood sample or both.",
+        "text_jp": "検査には尿サンプル、血液サンプル、またはその両方が含まれる。",
+        "is_correct": true
+      },
+      {
+        "id": "D",
+        "text_en": "Sanctioned athletes who are not retired can be tested.",
+        "text_jp": "引退していない資格停止中のアスリートも検査を受ける可能性がある。",
+        "is_correct": true
+      },
+      {
+        "id": "E",
+        "text_en": "Anyone who considers themselves an athlete can be tested.",
+        "text_jp": "自分をアスリートだと見なしている人は誰でも検査を受ける可能性がある。",
+        "is_correct": false
+      },
+      {
+        "id": "F",
+        "text_en": "Testing can happen at an athlete's home, hotel, training facility or any other place.",
+        "text_jp": "検査はアスリートの自宅、ホテル、練習施設、またはその他の場所で行われる可能性がある。",
+        "is_correct": true
+      },
+      {
+        "id": "G",
+        "text_en": "Athletes should always take the test. Refusing to do so could lead to an Anti-Doping Rule Violation (ADRV) and a sanction.",
+        "text_jp": "アスリートは常に検査を受けるべきである。拒否した場合はアンチ・ドーピング規則違反（ADRV）となり、制裁処分を受ける可能性がある。",
+        "is_correct": true
+      }
+    ]
+  },
+  {
+    "id": 17,
+    "filename": "スクリーンショット 2026-06-24 103618.png",
+    "question_en": "Place the following steps for providing a urine sample in the correct order.",
+    "question_jp": "尿サンプルを提供する手順を正しい順序に並べてください。",
+    "type": "order",
+    "options": [
+      {
+        "id": "1",
+        "text_en": "Step 1: Choose a sample collection kit.",
+        "text_jp": "ステップ 1: サンプル採取容器（キット）を選択する（自分で選ぶ権利があります）",
+        "is_correct": true
+      },
+      {
+        "id": "2",
+        "text_en": "Step 2: Wash hands with water only or wear gloves.",
+        "text_jp": "ステップ 2: 水だけで手を洗うか、手袋を着用する（サンプル汚染を防ぐため）",
+        "is_correct": true
+      },
+      {
+        "id": "3",
+        "text_en": "Step 3: Provide sample under direct observation.",
+        "text_jp": "ステップ 3: 直接観察のもとでサンプルを提供する（同性のDCO/シャペロンが立ち会います）",
+        "is_correct": true
+      },
+      {
+        "id": "4",
+        "text_en": "Step 4: Choose an A and B bottle kit.",
+        "text_jp": "ステップ 4: AボトルとBボトルのキットを選択する",
+        "is_correct": true
+      },
+      {
+        "id": "5",
+        "text_en": "Step 5: Pour part of the sample into the B bottle.",
+        "text_jp": "ステップ 5: サンプルの一部をBボトルに注ぐ（Bボトルを先に満たします）",
+        "is_correct": true
+      },
+      {
+        "id": "6",
+        "text_en": "Step 6: Pour part of the sample into the A bottle.",
+        "text_jp": "ステップ 6: サンプルの一部をAボトルに注ぐ",
+        "is_correct": true
+      },
+      {
+        "id": "7",
+        "text_en": "Step 7: Secure and seal the sample.",
+        "text_jp": "ステップ 7: サンプルを固定し封印する（漏れがないようしっかりと締めます）",
+        "is_correct": true
+      }
+    ]
+  },
+  {
+    "id": 18,
+    "filename": "スクリーンショット 2026-06-24 090836.png",
+    "question_en": "Athlete P has been experiencing difficulty sleeping. She's had a lot of stress lately and it's starting to cause her some anxiety. She speaks with her brother about it who suggests she look into a sleeping aid like an herbal supplement. Before Athlete P uses a supplement, what is the correct advice to give her? Select all that apply.",
+    "question_jp": "アスリートPは睡眠障害に悩まされています。最近ストレスが多く、それが不安を引き起こし始めています。彼女は兄に相談し、ハーブサプリメントのような睡眠補助薬を調べるよう勧められました。アスリートPがサプリメントを使用する前に、彼女に与えるべき正しいアドバイスは何ですか？当てはまるものをすべて選択してください。",
+    "type": "multiple",
+    "options": [
+      {
+        "id": "A",
+        "text_en": "Consult a medical professional.",
+        "text_jp": "医療専門家に相談する。",
+        "is_correct": true
+      },
+      {
+        "id": "B",
+        "text_en": "Ask about the supplement product and undergo a nutritional assessment to see if your diet can be optimized to your needs.",
+        "text_jp": "サプリメントについて質問し、ニーズに合わせて食事を最適化できるか栄養評価を受ける。",
+        "is_correct": true
+      },
+      {
+        "id": "C",
+        "text_en": "Buy a few different products in case the first one doesn't work.",
+        "text_jp": "最初の製品が効かない場合に備えて、いくつかの異なる製品を購入する（購入数が多いほど汚染リスクが増加します）。",
+        "is_correct": false
+      },
+      {
+        "id": "D",
+        "text_en": "If absolutely necessary, choose a batch-tested supplement and keep a copy of the batch certificate, a small amount of the supplement product, and proof of purchase like a receipt.",
+        "text_jp": "どうしても必要な場合は、ロット検査（バッチテスト）済みのサプリメントを選択し、バッチ証明書、サプリメントのサンプル（少量）、および領収書などの購入証明のコピーを保管しておく。",
+        "is_correct": true
+      },
+      {
+        "id": "E",
+        "text_en": "Read the label of the product first and ensure it says \"safe for athletes\"",
+        "text_jp": "製品のラベルをまず読み、「アスリートに安全」と書かれているか確認する（この表示自体に法的な保証はありません）。",
+        "is_correct": false
+      },
+      {
+        "id": "F",
+        "text_en": "Keep a food diary and analyze your diet. Maybe there are adjustments to your diet that can help.",
+        "text_jp": "食事日記をつけて食事を分析する。食事の調整が役立つ可能性がある。",
+        "is_correct": true
+      }
+    ]
+  },
+  {
+    "id": 19,
+    "filename": "スクリーンショット 2026-06-24 103720.png",
+    "question_en": "Which of the following statements about batch-tested supplements is true? Select all that apply.",
+    "question_jp": "バッチテスト（ロット検査）済みサプリメントに関する以下の説明のうち、正しいものはどれですか？当てはまるものをすべて選択してください。",
+    "type": "multiple",
+    "options": [
+      {
+        "id": "A",
+        "text_en": "If you're going to use a supplement, then a batch-tested supplement is the best choice.",
+        "text_jp": "サプリメントを使用せざるを得ない場合は、バッチテスト済みのサプリメントが最良の選択肢である（リスクを最小化するため）。",
+        "is_correct": true
+      },
+      {
+        "id": "B",
+        "text_en": "The principle of strict liability always applies, even for batch-tested supplements.",
+        "text_jp": "無過失責任（厳格責任）の原則は、バッチテスト済みのサプリメントであっても常に適用される（いかなる製品でも体内に入ったものは自身の責任）。",
+        "is_correct": true
+      },
+      {
+        "id": "C",
+        "text_en": "There is no way to guarantee that a supplement is free from banned substances.",
+        "text_jp": "サプリメントに禁止物質が含まれていないことを保証する方法はありません（100%の安全は存在しません）。",
+        "is_correct": true
+      },
+      {
+        "id": "D",
+        "text_en": "If one product from a company is batch-tested then all products from that company are safe to use.",
+        "text_jp": "ある企業の1つの製品がバッチテストされていれば、その企業のすべての製品が安全に使用できる。",
+        "is_correct": false
+      },
+      {
+        "id": "E",
+        "text_en": "When batch testing, it's not possible to screen for all substances on the Prohibited List (List).",
+        "text_jp": "バッチテストでは、禁止表リストのすべての禁止物質をスクリーニングすることは不可能である。",
+        "is_correct": true
+      },
+      {
+        "id": "F",
+        "text_en": "Just because a product is batch-tested in one country doesn't mean it's also safe to buy and use in other countries.",
+        "text_jp": "ある国で製品がバッチテストされているからといって、他の国で購入して使用することも安全であるとは限らない（偽造品や流通経路による汚染のリスク）。",
+        "is_correct": true
+      },
+      {
+        "id": "G",
+        "text_en": "Batch-tested supplements are always safe to use.",
+        "text_jp": "バッチテスト済みのサプリメントは常に安全に使用できる。",
+        "is_correct": false
+      }
+    ]
+  },
+  {
+    "id": 20,
+    "filename": "スクリーンショット 2026-06-24 103817.png",
+    "question_en": "Athlete G is notified by a Doping Control Officer (DCO) that he has been selected for testing. What are some of his other rights? Select all that apply.",
+    "question_jp": "アスリートGはドーピング検査官（DCO）から、検査対象に選ばれたことを知らされました。検査プロセスにおけるアスリートGの権利には、他にどのようなものがありますか？当てはまるものをすべて選択してください。",
+    "type": "multiple",
+    "options": [
+      {
+        "id": "A",
+        "text_en": "Athlete G has the right to ask the DCO questions and for more information during the testing process.",
+        "text_jp": "検査プロセス中、DCOに質問や詳細な情報を求める権利。",
+        "is_correct": true
+      },
+      {
+        "id": "B",
+        "text_en": "Athlete G has the right to request an interpreter if he doesn't speak the same language as the DCO.",
+        "text_jp": "DCOと同じ言語を話さない場合、通訳を要求する権利。",
+        "is_correct": true
+      },
+      {
+        "id": "C",
+        "text_en": "Athlete G has the right to request a modification in the testing process if he is an athlete with an impairment.",
+        "text_jp": "障がいのあるアスリートである場合、検査プロセスの変更・配慮（モディフィケーション）を求める権利。",
+        "is_correct": true
+      },
+      {
+        "id": "D",
+        "text_en": "Athlete G has the right to request to go and eat before taking the test while the DCO stays with his coach.",
+        "text_jp": "検査を受ける前に食事を摂ることを要求し、その間DCOがコーチと一緒に待機することを求める権利（DCOは常にアスリートを監視する必要があるため不可）。",
+        "is_correct": false
+      },
+      {
+        "id": "E",
+        "text_en": "Athlete G has the right to request a delay for a valid reason like finishing his training session or receiving necessary medical attention but he needs to remain in sight of the DCO at all times.",
+        "text_jp": "練習セッションの終了や必要な医療処置を受けるなど、正当な理由で検査の遅延を要求する権利（ただし、常にDCOの視界内に留まる必要があります）。",
+        "is_correct": true
+      },
+      {
+        "id": "F",
+        "text_en": "Athlete G has the right to document any concerns about the testing process on the Doping Control Form (DCF).",
+        "text_jp": "ドーピング検査書（DCF）に検査プロセスに関する懸念事項を記録する権利。",
+        "is_correct": true
+      }
+    ]
+  },
+  {
+    "id": 21,
+    "filename": "スクリーンショット 2026-06-24 103918.png",
+    "question_en": "Testing positive is one way to receive an Anti-Doping Rule Violation (ADRV). What are some other ways? Select all that apply.",
+    "question_jp": "検査で陽性判定が出ることは、アンチ・ドーピング規則違反（ADRV）の1つの形です。他にはどのような規則違反がありますか？当てはまるものをすべて選択してください。",
+    "type": "multiple",
+    "options": [
+      {
+        "id": "A",
+        "text_en": "Using a medication that contains a banned substance to treat a medical condition without having a TUE in place.",
+        "text_jp": "TUE（治療使用特例）を取得せずに、医療上の治療として禁止物質を含む薬を使用する（使用自体が違反）。",
+        "is_correct": true
+      },
+      {
+        "id": "B",
+        "text_en": "Forgetting to file your Whereabouts information 3 times in a 12-month period.",
+        "text_jp": "12ヶ月の間に3回居場所情報の提出を怠る、または間違える（居場所情報関連義務違反）。",
+        "is_correct": true
+      },
+      {
+        "id": "C",
+        "text_en": "Associating with Athlete Support Personnel (ASP) who are serving a period of ineligibility.",
+        "text_jp": "資格停止処分中のアスリートサポートパーソネル（指導者や医師等）と関係・協力関係を持つ（禁止関連性）。",
+        "is_correct": true
+      },
+      {
+        "id": "D",
+        "text_en": "Tampering with your sample.",
+        "text_jp": "サンプルを改ざんまたは細工する行為。",
+        "is_correct": true
+      },
+      {
+        "id": "E",
+        "text_en": "Evading or refusing to provide a sample.",
+        "text_jp": "サンプルの提供を回避、または拒否する行為。",
+        "is_correct": true
+      },
+      {
+        "id": "F",
+        "text_en": "Possessing a banned substance.",
+        "text_jp": "禁止物質を保有する行為。",
+        "is_correct": true
+      },
+      {
+        "id": "G",
+        "text_en": "Discouraging someone from reporting suspected doping or retaliating against someone who has.",
+        "text_jp": "ドーピング疑惑の報告を妨害する、またはすでに報告した人に対して報復する行為。",
+        "is_correct": true
+      },
+      {
+        "id": "H",
+        "text_en": "Reporting your teammate if you suspect they are doping.",
+        "text_jp": "チームメイトがドーピングしている疑いがある場合に報告する行為（これは規則違反ではありません）。",
+        "is_correct": false
+      }
+    ]
+  },
+  {
+    "id": 22,
+    "filename": "スクリーンショット 2026-06-24 090940.png",
+    "question_en": "Athlete K had a positive test. She was using a supplement that she hadn't researched properly and tested positive for a specified substance. What sanction might she face?",
+    "question_jp": "アスリートKは検査で陽性となりました。彼女は適切に調査しなかったサプリメントを使用しており、特定物質（specified substance）に対して陽性判定が出ました。彼女はどのような制裁に直面する可能性がありますか？",
+    "type": "single",
+    "options": [
+      {
+        "id": "A",
+        "text_en": "The basic sanction is 2 years - unless the Anti-Doping Organization (ADO) can demonstrate that it was on purpose (intentional) and then the sanction would be 4 years.",
+        "text_jp": "基本的な制裁は2年間である。ただし、アンチ・ドーピング機関（ADO）がそれが意図的（故意）であったことを証明できる場合、制裁は4年間となる。",
+        "is_correct": true
+      },
+      {
+        "id": "B",
+        "text_en": "The basic sanction is a lifetime ban from sport.",
+        "text_jp": "基本的な制裁はスポーツ界からの永久追放である。",
+        "is_correct": false
+      },
+      {
+        "id": "C",
+        "text_en": "Normally used for performance enhancement.",
+        "text_jp": "通常、パフォーマンス向上のために使用される。",
+        "is_correct": false
+      }
+    ]
+  },
+  {
+    "id": 23,
+    "filename": "スクリーンショット 2026-06-24 090951.png",
+    "question_en": "The principle of strict liability says that you are responsible for anything found in your system, regardless of how it got there or whose advice you followed. So, before you take any medication you should always... (select all that apply).",
+    "question_jp": "無過失責任（厳格責任）の原則は、体内に検出されたすべての物質に対し、それがどのようにして入ったか、誰のアドバイスに従ったかに関わらず、アスリート本人が責任を負うというものです。そのため、薬を服用する前には常に以下を行う必要があります。当てはまるものをすべて選択してください。",
+    "type": "multiple",
+    "options": [
+      {
+        "id": "A",
+        "text_en": "Check to see if the active ingredients of the medication are on the Prohibited List (List).",
+        "text_jp": "薬の有効成分が禁止表リストに載っているか確認する。",
+        "is_correct": true
+      },
+      {
+        "id": "B",
+        "text_en": "Tell medical professionals that you are an athlete and that you must abide by the anti-doping rules.",
+        "text_jp": "医療従事者に対して、自分がアスリートであり、アンチ・ドーピング規則に従う必要があることを伝える。",
+        "is_correct": true
+      },
+      {
+        "id": "C",
+        "text_en": "Check whether you need to apply for a Therapeutic Use Exemption (TUE) with the relevant Anti-Doping Organization (ADO).",
+        "text_jp": "関連するアンチ・ドーピング機関（ADO）に治療使用特例（TUE）を申請する必要があるか確認する。",
+        "is_correct": true
+      },
+      {
+        "id": "D",
+        "text_en": "Ask your coach if the medication is safe to use.",
+        "text_jp": "コーチにその薬が安全に使用できるか尋ねる（コーチは医療専門家ではないため、これだけでは不十分で安全は保証されません）。",
+        "is_correct": false
+      }
+    ]
+  },
+  {
+    "id": 24,
+    "filename": "スクリーンショット 2026-06-24 104027.png",
+    "question_en": "As an elite athlete, you will often be seen as a role model to the next generation of athletes. If you could give a young, up-and-coming athlete advice about participating in clean sport, what would be the correct advice to give them? Select all that apply.",
+    "question_jp": "エリートアスリートとして、あなたは次世代のアスリートのロールモデルと見なされることがよくあります。若く有望なアスリートにクリーンなスポーツへの参加についてアドバイスをするとしたら、どのようなものが正しいでしょうか？当てはまるものをすべて選択してください。",
+    "type": "multiple",
+    "options": [
+      {
+        "id": "A",
+        "text_en": "It's difficult to make it to the top of sport without help. It's risky but if you want to reach the top you have to look for ways to do this such as by using supplement products and other substances that can help. It's the only way and all athletes are doing this.",
+        "text_jp": "助けなしでスポーツのトップに立つのは困難です。リスクはありますが、トップに達したいなら、役立つサプリメント製品やその他の物質を使用するなど、そのための方法を探す必要があります。それが唯一の方法であり、すべてのアスリートがこれを行っています（これは規則違反・不正の推奨であり、不適切なアドバイスです）。",
+        "is_correct": false
+      },
+      {
+        "id": "B",
+        "text_en": "If you're ever in a situation that feels dishonest or uncomfortable and you suspect that someone is doping, you can demonstrate courage and report your suspicions. Your Anti-Doping Organization (ADO) might have a way to report anonymously or you can use WADA's Whistleblower program, Speak Up!",
+        "text_jp": "不正や違和感を覚える状況に直面し、誰かがドーピングしている疑いがある場合、勇気を出してその疑いを報告することができます。所属するアンチ・ドーピング機関（ADO）に匿名で報告する方法があるかもしれませんし、WADAの告発プログラム「Speak Up!」を利用することもできます。",
+        "is_correct": true
+      },
+      {
+        "id": "C",
+        "text_en": "Act with integrity and do the right thing, even when no one is watching. Train and compete in line with the anti-doping rules. Clean sport means being able to walk away from the field of play knowing your performances were honest.",
+        "text_jp": "誰も見ていなくても誠実に行動し、正しいことを行いましょう。アンチ・ドーピング規則に従ってトレーニングし、競い合います。クリーンなスポーツとは、自分のパフォーマンスが誠実であったと確信して競技場を後にできることを意味します。",
+        "is_correct": true
+      },
+      {
+        "id": "D",
+        "text_en": "It is important to seek advice and support from those around you but always think about what your values and priorities are. If it doesn't feel right, trust yourself and do what you think is best, not what others might be telling you to do.",
+        "text_jp": "周囲の人々からアドバイスやサポートを求めることは重要ですが、常に自分の価値観や優先順位が何であるかを考えてください。もし違うと感じたら、自分自身を信じ、他人が何を言おうとも自分が最善と思うことを行いましょう。",
+        "is_correct": true
+      },
+      {
+        "id": "E",
+        "text_en": "There are times that you might feel vulnerable, or think that everyone else is doping. In these moments, remember your values and make choices that support these.",
+        "text_jp": "自分が弱い立場にあると感じたり、他の全員がドーピングしていると思ったりすることがあるかもしれません。そのような時は、自分の価値観を思い出し、それを支える選択をしてください。",
+        "is_correct": true
+      },
+      {
+        "id": "F",
+        "text_en": "Be true to yourself. Clean sport is about values. Values like respect and fairness. In clean sport athletes respect themselves, each other, their sport and, importantly, the anti-doping rules.",
+        "text_jp": "自分自身に素直になりましょう。クリーンなスポーツは価値観に関わるものです。尊重や公平性といった価値観です。クリーンなスポーツにおいて、アスリートは自分自身、お互い、自分たちのスポーツ、およびアンチ・ドーピング規則を尊重します。",
+        "is_correct": true
+      }
+    ]
+  },
+  {
+    "id": 25,
+    "filename": "スクリーンショット 2026-06-24 104152.png",
+    "question_en": "You and your teammates are concerned that the team you just competed against is doping. This situation makes you feel uneasy. You want to report this suspected doping so you go to your Anti-Doping Organization's (ADO'S) website but they don't have a way to report suspected doping or share concerns. So, you check out WADA's Whistleblower program, Speak Up! Which of the following statements are true about WADA's Whistleblower program? Select all that apply.",
+    "question_jp": "あなたとチームメイトは、対戦したばかりのチームがドーピングをしているのではないかと懸念しています。この状況はあなたに不安を与えます。あなたはこのドーピング疑惑を報告したいと思い、所属するアンチ・ドーピング機関（ADO）のウェブサイトに行きましたが、そこには疑惑を報告したり懸念を共有したりする窓口がありませんでした。そこで、WADAの告発プログラム「Speak Up!」をチェックします。WADAの告発プログラムについて、以下の記述のうち正しいものはどれですか？当てはまるものをすべて選択してください。",
+    "type": "multiple",
+    "options": [
+      {
+        "id": "A",
+        "text_en": "You can report your suspicions, becoming an informant, and end the process there. Or, you can continue to cooperate with the investigation and become a whistleblower.",
+        "text_jp": "疑いを報告し、情報提供者（Informant）となってそこでプロセスを終了するか、あるいは調査への協力を続けて告発者（Whistleblower）になるかを選択できます。",
+        "is_correct": true
+      },
+      {
+        "id": "B",
+        "text_en": "You can choose to remain anonymous.",
+        "text_jp": "匿名を選択できます（匿名での通報も可能です）。",
+        "is_correct": true
+      },
+      {
+        "id": "C",
+        "text_en": "WADA's Whistleblower program, Speak Up!, can be accessed through the website https://speakup.wada-ama.org/",
+        "text_jp": "WADAの告発プログラム「Speak Up!」は、ウェブサイト https://speakup.wada-ama.org/ からアクセスできます。",
+        "is_correct": true
+      },
+      {
+        "id": "D",
+        "text_en": "All information reported is stored confidentially.",
+        "text_jp": "報告されたすべての情報は機密として安全に保管されます。",
+        "is_correct": true
+      },
+      {
+        "id": "E",
+        "text_en": "WADA's Whistleblower program, Speak Up!, can be accessed through the Speak Up! App.",
+        "text_jp": "WADAの告発プログラム「Speak Up!」は、「Speak Up!」アプリからアクセスできます。",
+        "is_correct": true
+      },
+      {
+        "id": "F",
+        "text_en": "All information reported will be acted upon.",
+        "text_jp": "報告されたすべての情報に基づいて対応が行われます（実際には、情報の真偽や調査の価値が評価された上で対応が決定されます）。",
+        "is_correct": false
+      },
+      {
+        "id": "G",
+        "text_en": "You can report an alleged Anti-Doping Rule Violation (ADRV) or an act that goes against clean sport.",
+        "text_jp": "申し立てられたアンチ・ドーピング規則違反（ADRV）や、クリーンなスポーツに反する行為を報告できます。",
+        "is_correct": true
+      }
+    ]
+  }
+]
